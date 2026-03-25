@@ -12,7 +12,7 @@ openai
 llama-index
 llama-index-core
 weaviate-client==4.5.7
-streamlit==1.30.0
+streamlit==1.54.0
 youtube_transcript_api
 pathlib
 pytube
